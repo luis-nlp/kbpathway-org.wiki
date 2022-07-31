@@ -1,13 +1,13 @@
 Welcome to the kbpathway-org wiki!
 
-Supplementary material
+# Supplementary material
 
-Results and analysis of 20 pharmacokinetic pathways
+## Results and analysis of 20 pharmacokinetic pathways
 
 
-[Atorvastatin](https://sites.google.com/d/1HTgnQu35Hj6LPQ7vlzGDa1l0GW8LcQrH/p/1bd4UuDXK4i1mke0a7Sxk89W3-p9YWFxJ/edit)
-[Clopidogrel](https://sites.google.com/d/1HTgnQu35Hj6LPQ7vlzGDa1l0GW8LcQrH/p/1hfXFBh_bUkt12x5ER-Q8yWQlwl8ayJr-/edit)
-[Desipramine](https://sites.google.com/d/1HTgnQu35Hj6LPQ7vlzGDa1l0GW8LcQrH/p/1SyuCerau_z1ZtRHHusnr-2lEq2clJjHa/edit)
+* [Atorvastatin](https://sites.google.com/a/asu.edu/pathway-synthesis/supplementary-material/atorvastatin)
+* [Clopidogrel](https://sites.google.com/a/asu.edu/pathway-synthesis/supplementary-material/clopidogrel)
+* [Desipramine](https://sites.google.com/a/asu.edu/pathway-synthesis/supplementary-material/desipramine)
 [Erlotinib](https://sites.google.com/d/1HTgnQu35Hj6LPQ7vlzGDa1l0GW8LcQrH/p/1J2LhLfYT4X6QWO_IFbcrIFtOdiOqisVL/edit)
 [Fluoxetine](https://sites.google.com/d/1HTgnQu35Hj6LPQ7vlzGDa1l0GW8LcQrH/p/1ovoe-UY60L5v3KnVJUk_o2Oh0xc936PQ/edit)
 [Fluvastatin](https://sites.google.com/d/1HTgnQu35Hj6LPQ7vlzGDa1l0GW8LcQrH/p/1tnwBcP5U83ITPYU2y9-KJFv21uePDqqz/edit)
